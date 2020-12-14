@@ -57,3 +57,5 @@ Once the analysis/snapshot generation has completed, The following objects and l
  WTX_ITEM,WTX_MTTFile, WTX_MMSFile, WTX_Group, WTX_MAP, WTX_InputFileSource, WTX_InputDBSource, WTX_MMS_MDQ, WTX_OutPut_FileTarget, WTX_ShellComand, WTX_MDQDatabase, WTX_InputFIle, WTX_OutFIle, WTX_TypeTree, WTX_MCDFile, WTX_MCD_MMS, WTX_MMSTable, WTX_MDQFile, WTX_MDQ_Table, WTX_MDQ_Proc, WTX_MDQ_QUERY, WTX_BATFIle, WTX_OutputBAT_Target
 
 Links:
+
+![Link1](https://user-images.githubusercontent.com/29142794/102070774-96399400-3e25-11eb-8a42-425ff92f3d0c.JPG)
