@@ -5,14 +5,13 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
-- [AIP Console compatibility](#Console)
+- [AIP compatibility](#Console)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)  
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
-- [How to use BAT script](#Bat) 
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
@@ -62,3 +61,18 @@ Links:
 
 
 ![Link2](https://user-images.githubusercontent.com/29142794/102071041-f29cb380-3e25-11eb-9aaa-4d6c09c9f42f.JPG)
+
+
+
+<a name="KnownIssues"></a>
+## Known issues
+- None
+
+<a name="Limitations"></a>
+## Limitations and potential enhancements
+- None
+
+<a name="RN"></a>
+##  Release Notes
+#### Version 2.0.0
+- Initial publication
