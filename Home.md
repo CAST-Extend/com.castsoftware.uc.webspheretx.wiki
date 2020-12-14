@@ -8,6 +8,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 - [AIP compatibility](#Console)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
+- [Dependency](#Dependency)
 - [Operation instructions](#Operation)  
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
@@ -43,6 +44,11 @@ This extension is compatible with the following DBMS servers (hosting the triple
 Follow the instructions available at
 https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. No configuration is required. The analysis automatically executes the extension.
 
+<a name="Dependency"></a>
+## Following IBM binary to xml conversion utility required
+
+IBM WebSphere Transformation Extender 8.4.1 mexport utility
+IBM WebSphere Transformation Extender 8.4.1 texport utility
 
 <a name="Operation"></a>
 ## Operation instructions
@@ -69,8 +75,8 @@ Links:
 - None
 
 <a name="Limitations"></a>
-## Limitations and potential enhancements
-- None
+## This extension is based on client specific requirement and following files are out of scope
+ *.MDE, .MME, .MTR and .MDG
 
 <a name="RN"></a>
 ##  Release Notes
