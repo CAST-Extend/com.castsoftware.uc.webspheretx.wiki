@@ -22,7 +22,7 @@ This extension provides support for WTX(WebSphere Transformation Extender) Techn
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-If application contains WTX (you have MTT, MSD, MMS,MCD & MDQ Files in source code)  and want to view these object types and their links. Use this extension.
+If application contains WTX (you have MTT, MMS,MCD & MDQ Files in source code)  and want to view these object types and their links. Use this extension.
 
 <a name="Console"></a>
 ## AIP Console compatibility
