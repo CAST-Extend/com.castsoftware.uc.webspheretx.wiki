@@ -1,0 +1,59 @@
+Welcome to the com.castsoftware.uc.webspheretx wiki!
+
+Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. <br/>Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license.
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [AIP Console compatibility](#Console)
+- [Supported DBMS servers](#SupportedDBMS)
+- [Configuration instructions](#Configuration)
+- [Operation instructions](#Operation)  
+   - [Analysis processing](#Analysis)
+   - [Checks to be performed upon analysis](#Checks)
+- [What results can you expect?](#expect)
+- [How to use BAT script](#Bat) 
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RN)
+
+## **Introduction**
+
+This extension provides support for WTX(WebSphere Transformation Extender) Technology. This extension will create links between MMT files, Maps, Output Files, MCD files & Database objects.
+
+<a name="situation"></a>
+##  In what situation should you install this extension?
+If application contains WTX (you have MTT, MSD, MMS,MCD & MDQ Files in source code)  and want to view these object types and their links. Use this extension.
+
+<a name="Console"></a>
+## AIP Console compatibility
+This extension has been tested with CAST AIP 8.3.16
+
+
+<a name="SupportedDBMS"></a>
+## Supported DBMS servers
+This extension is compatible with the following DBMS servers (hosting the triplet):
+
+| CAST AIP release       | CSS 2.0 or 3.0 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  | 
+
+
+<a name="Configuration"></a>
+## Download, installation and configuration instructions
+Follow the instructions available at
+https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. No configuration is required. The analysis automatically executes the extension.
+
+
+<a name="Operation"></a>
+## Operation instructions
+This extension requires a license key allowing the function points counting to be entered and registered in the CAST Analysis and Dashboard services.  
+
+Configuration is possible thanks to `wtxpath.cfg` file is also available in the same folder in which path has been set for example WTX installer path, target path, log path and application name variable. We can update the value according to the environment. Please do not delete this it will impact or raise an error during snapshot.
+    
+<a name="expect"></a>
+## What results can you expect?
+Once the analysis/snapshot generation has completed, The following objects and links will be displayed in CAST Enlighten.
+ WTX_ITEM,WTX_MTTFile, WTX_MMSFile, WTX_Group, WTX_MAP, WTX_InputFileSource, WTX_InputDBSource, WTX_MMS_MDQ, WTX_OutPut_FileTarget, WTX_ShellComand, WTX_MDQDatabase, WTX_InputFIle, WTX_OutFIle, WTX_TypeTree, WTX_MCDFile, WTX_MCD_MMS, WTX_MMSTable, WTX_MDQFile, WTX_MDQ_Table, WTX_MDQ_Proc, WTX_MDQ_QUERY, WTX_BATFIle, WTX_OutputBAT_Target
+
+Links:
