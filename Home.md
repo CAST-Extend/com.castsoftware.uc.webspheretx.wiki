@@ -61,6 +61,121 @@ Configuration is possible thanks to `wtxpath.cfg` file is also available in the 
 Once the analysis/snapshot generation has completed, The following objects and links between them will be displayed in CAST Enlighten.
  WTX_ITEM,WTX_MTTFile, WTX_MMSFile, WTX_Group, WTX_MAP, WTX_InputFileSource, WTX_InputDBSource, WTX_MMS_MDQ, WTX_OutPut_FileTarget, WTX_ShellComand, WTX_MDQDatabase, WTX_InputFIle, WTX_OutFIle, WTX_TypeTree, WTX_MCDFile, WTX_MCD_MMS, WTX_MMSTable, WTX_MDQFile, WTX_MDQ_Table, WTX_MDQ_Proc, WTX_MDQ_QUERY, WTX_BATFIle, WTX_OutputBAT_Target
 
+
+<table class="wrapped">
+      <tbody>
+        <tr>
+          <th>SNo</th>
+          <th>Description</th>
+        </tr>
+        <tr>
+          <td colspan="1">
+            1
+          </td>
+          <td colspan="1">WTX_ITEM</td>
+        </tr>
+        <tr>
+          <td>
+            2
+          </td>
+          <td colspan="1"> WTX_MTTFile
+          </td>
+        </tr>
+        <tr>
+          <td colspan="1">
+            3
+          </td>
+          <td colspan="1">WTX_MMSFile</td>
+        </tr>
+        <tr>
+          <td colspan="1">
+            4
+          </td>
+          <td colspan="1">WTX_Group</td>
+        </tr>
+        <tr>
+          <td colspan="1">5 </td>
+          <td colspan="1">WTX_MAP</td>
+        </tr>
+		<tr>
+          <td colspan="1"> 6</td>
+          <td colspan="1">WTX_InputFileSource</td>
+        </tr>
+		<tr>
+          <td colspan="1">7 </td>
+          <td colspan="1">WTX_InputDBSource</td>
+        </tr>
+		<tr>
+          <td colspan="1">8 </td>
+          <td colspan="1">WTX_MMS_MDQ</td>
+        </tr>
+	<tr>
+          <td colspan="1">9 </td>
+          <td colspan="1">WTX_OutPut_FileTarget</td>
+        </tr>
+         <tr>
+          <td colspan="1">10 </td>
+          <td colspan="1">WTX_ShellComand</td>
+        </tr>
+        <tr>
+          <td colspan="1">11 </td>
+          <td colspan="1">WTX_MDQDatabase</td>
+        </tr>
+         <tr>
+          <td colspan="1">12 </td>
+          <td colspan="1">WTX_InputFIle</td>
+        </tr>
+         <tr>
+          <td colspan="1">13 </td>
+          <td colspan="1">WTX_OutFIle</td>
+        </tr>
+         <tr>
+          <td colspan="1">14 </td>
+          <td colspan="1">WTX_TypeTree</td>
+         </tr>
+          <tr>
+          <td colspan="1">15 </td>
+          <td colspan="1">WTX_MCDFile</td>
+        </tr>
+          <tr>
+          <td colspan="1">16 </td>
+          <td colspan="1">WTX_MCD_MMS</td>
+        </tr>
+         <tr>
+          <td colspan="1">17 </td>
+          <td colspan="1">WTX_MMSTable</td>
+        </tr>
+         <tr>
+          <td colspan="1">18 </td>
+          <td colspan="1">WTX_MDQFile</td>
+        </tr>
+        <tr>
+          <td colspan="1">19 </td>
+          <td colspan="1">WTX_MDQ_Table</td>
+        </tr>
+         <tr>
+          <td colspan="1">20 </td>
+          <td colspan="1">WTX_MDQ_Proc</td>
+        </tr>
+        <tr>
+          <td colspan="1">21 </td>
+          <td colspan="1">WTX_MDQ_QUERY</td>
+        </tr>
+        <tr>
+          <td colspan="1">22 </td>
+          <td colspan="1">WTX_BATFIle</td>
+        </tr>
+         <tr>
+          <td colspan="1">23 </td>
+          <td colspan="1"> WTX_OutputBAT_Target</td>
+        </tr>
+      </tbody>
+    </table>
+
+
+
+
+
 Links:
 
 ![Link1](https://user-images.githubusercontent.com/29142794/102070774-96399400-3e25-11eb-8a42-425ff92f3d0c.JPG)
