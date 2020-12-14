@@ -19,11 +19,11 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 
 ## **Introduction**
 
-This extension provides support for WTX(WebSphere Transformation Extender) Technology. This extension will create links between MMT files, Maps, Output Files, MCD files & Database objects.
+This extension provides support for WTX(WebSphere Transformation Extender) Technology. This extension will create links between MTT files, Maps, Output Files, MCD files & Database objects.
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-If application contains WTX (you have MTT, MMS,MCD & MDQ Files in source code)  and want to view these object types and their links. Use this extension.
+If application contains WTX (you have MTT, MMS,MCD & MDQ Files in source code)  and want to view these object types and their links. Use this extension with IBM conversion utility.
 
 <a name="Console"></a>
 ## AIP Console compatibility
