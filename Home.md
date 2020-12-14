@@ -77,6 +77,7 @@ Links:
 <a name="Limitations"></a>
 ## This extension is based on client specific requirement and following files are out of scope
  *.MDE, .MME, .MTR and .MDG
+ No quality rules associated with this extension
 
 <a name="RN"></a>
 ##  Release Notes
