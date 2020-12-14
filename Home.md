@@ -45,10 +45,12 @@ Follow the instructions available at
 https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. No configuration is required. The analysis automatically executes the extension.
 
 <a name="Dependency"></a>
-## Following IBM binary to xml conversion utility required
+## Dependency
+Following IBM binary to xml conversion utility required
 
-IBM WebSphere Transformation Extender 8.4.1 mexport utility
-IBM WebSphere Transformation Extender 8.4.1 texport utility
+* IBM WebSphere Transformation Extender 8.4.1 mexport utility
+
+* IBM WebSphere Transformation Extender 8.4.1 texport utility
 
 <a name="Operation"></a>
 ## Operation instructions
@@ -59,8 +61,6 @@ Configuration is possible thanks to `wtxpath.cfg` file is also available in the 
 <a name="expect"></a>
 ## What results can you expect?
 Once the analysis/snapshot generation has completed, The following objects and links between them will be displayed in CAST Enlighten.
- WTX_ITEM,WTX_MTTFile, WTX_MMSFile, WTX_Group, WTX_MAP, WTX_InputFileSource, WTX_InputDBSource, WTX_MMS_MDQ, WTX_OutPut_FileTarget, WTX_ShellComand, WTX_MDQDatabase, WTX_InputFIle, WTX_OutFIle, WTX_TypeTree, WTX_MCDFile, WTX_MCD_MMS, WTX_MMSTable, WTX_MDQFile, WTX_MDQ_Table, WTX_MDQ_Proc, WTX_MDQ_QUERY, WTX_BATFIle, WTX_OutputBAT_Target
-
 
 <table class="wrapped">
       <tbody>
