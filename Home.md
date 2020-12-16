@@ -7,6 +7,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 - [In what situation should you install this extension?](#situation)
 - [AIP compatibility](#Console)
 - [Supported DBMS servers](#SupportedDBMS)
+- [Use Cases](#Use)
 - [Configuration instructions](#Configuration)
 - [Dependency](#Dependency)
 - [Operation instructions](#Operation)  
