@@ -36,7 +36,7 @@ This extension is compatible with the following DBMS servers (hosting the triple
 
 | CAST AIP release       | CSS 2.0 or 3.0 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |(https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | https://github.com/CAST-Extend/resourceALT/blob/master/error.png
 
 
 <a name="Configuration"></a>
@@ -46,12 +46,45 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and i
 
 <a name="Dependency"></a>
 ## Dependency
+## IBM WebSphere TX versions compatibility
 Following IBM binary to xml conversion utility required
 
 * IBM WebSphere Transformation Extender 8.4.1 mexport utility
 
 * IBM WebSphere Transformation Extender 8.4.1 texport utility
 
+<table class="wrapped">
+      <tbody>
+        <tr>
+          <th>WTX Version</th>
+          <th>Supported</th>
+        </tr>
+        <tr>
+          <td colspan="1">
+            8.4.1
+          </td>
+          <td colspan="1">Yes</td>
+        </tr>
+       <tr>
+          <td colspan="1">
+            9.0.0
+          </td>
+          <td colspan="1">Not Encountered</td>
+        </tr>
+       <tr>
+          <td colspan="1">
+            10.0.0
+          </td>
+          <td colspan="1">Not Encountered</td>
+        </tr>
+      <tr>
+          <td colspan="1">
+            10.0.1
+          </td>
+          <td colspan="1">Not Encountered</td>
+        </tr>
+  </tbody>
+    </table>
 <a name="Operation"></a>
 ## Operation instructions
 This extension requires a license key allowing the function points counting to be entered and registered in the CAST Analysis and Dashboard services.  
