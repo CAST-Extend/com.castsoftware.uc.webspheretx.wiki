@@ -38,6 +38,18 @@ This extension is compatible with the following DBMS servers (hosting the triple
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)
 
+<a name="Use"></a>
+## Use cases
+This extension provides the following support:
+* Knowledge Discovery : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
+* Function Points (transactions): a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* Sizing: a green tick indicates that the quality model can measure technical sizes
+* Quality: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery      | FP count | Sizing | Quality |
+| -----------------------|:----:|:------:|:--------: |
+| ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)
+
 
 <a name="Configuration"></a>
 ## Download, installation and configuration instructions
