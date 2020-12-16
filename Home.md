@@ -36,7 +36,7 @@ This extension is compatible with the following DBMS servers (hosting the triple
 
 | CAST AIP release       | CSS 2.0 or 3.0 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |(https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | https://github.com/CAST-Extend/resourceALT/blob/master/error.png
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)
 
 
 <a name="Configuration"></a>
