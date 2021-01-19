@@ -242,5 +242,7 @@ Links:
 
 <a name="RN"></a>
 ##  Release Notes
+#### Version 2.0.2
+* Fixed duplicate GUID issue and warnings
 #### Version 2.0.0
 - Initial publication
